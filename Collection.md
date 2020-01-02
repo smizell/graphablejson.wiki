@@ -1,0 +1,1 @@
+This is the holding page for the definition for a collection resource. It's to be used for now to denote objects that are collections.
